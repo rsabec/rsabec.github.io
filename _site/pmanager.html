@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>pmanager</title>
+	
+	<!-- Load the jQuery library first -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+<script type="text/javascript">
+var utag_data = {
+parent_domain : 'parenttoiframe.com',
+cp_utag_db : 'nowsomethingElse',
+qp_test : 'not-test',
+meta_test_meta : 'nowsomethingdifferent',
+is_mobile : 'false',
+plus_test:'testing1234+56789+1123655465',
+country_code: "FR",
+hdl_primary_key : "home",
+dimension19 :"test dimension19",
+dimension18 : "test dimension18",
+    logged_in_status: "anonymous",
+    aw_pageView : 'page_view',
+  //  customer_id : 'tealium1234567',
+   // api_params: "itineraryCode=LAL&embarkPortCode=LAX&shipCode=IM&durationDays=4&dayOfWeek=Sun&stateCode=&rateCode=&numberOfGuests=2&isMilitary=false&isSenior=false&isPastGuest=false&tgo=",
+    badges: '',
+    gold_member: '123456',
+    //customer_id: "rsabec",
+    customer_status : '1',
+  //  customer_email : "robert.sabec@tealium.com",
+   // customer_email_hash : "asdfasdgsadlnkjdashv",
+    page_name: "homepage", // contains page name information
+    page_type: "Homepage", // Type of page eg. home, category, product, search, cart, checkout, receipt, account
+    template_name: "national-home",
+ //   country_code: "US",
+    page_category_id :"MAIN  PAGES",
+    zip: '92009',
+    gtag_ecommerce_action : 'view_item_list',
+    product_impression_variant: ['blue', 'red', 'red', 'black'], //"UDO Variable","","Specifies the variant of the product"
+    product_impression_price: ['3.00', '1.99', '3.44', '10.99'], //"UDO Variable","","Specifies the price of the product in the impression"
+    product_impression_position: ['1', '2', '1', '2'], //"UDO Variable","","Specifies the position of the product in the impression"
+    product_impression_name: ['Go To Shirt', 'Bluffside Shirt', 'Pocket T-Shirt', 'Pullover Shirt'], //"UDO Variable","","Specifies the name of the product in the impression"
+    product_impression_list: ['Freq_viewed', 'Freq_viewed', 'select', 'select'], //"UDO Variable","","Specifies the list or collection to which the product belongs"
+    product_impression_id: ['productxt123', 'productss233', 'productdd849', 'productrr908'], //"UDO Variable","","Specifies the id of the product in the impression"
+    product_impression_category: ['shirt', 'shirt', 'shirt', 'shirt'], //"UDO Variable","","Specifies the category of the product in the impression"
+   product_impression_list_name : 'Freq_viewed',
+    promotion_position: ["1"],
+    promotion_name: ["Title 1"],
+    promotion_data: ["Data 2"],
+    promotion_creative: ["Title 1"],
+    promotion_id: ["testPromo01"],
+    site_layout_type: "desktop",
+    country: "/az_az/",
+    boolean_trueOrfalse: true,
+    platform: "CVS_DESKTOP",
+    APPLICATIONID: "com.ups.trackWeb",
+PAGEID: "tracking/trackWeb/tra(3det).html",
+//site_country : 'CA',
+COUNTRY: "FR",
+LANGUAGE: "fr",
+TRACKING_NUMBER: "1Z0368490286491049",
+UPS_ACCOUNT_NUMBER: "abc123",
+PACKAGE_ACTIVITY_CODE: "OF",
+PACKAGE_STATUS_CODE: "D",
+PACKAGE_DIRECTION: "TO",
+page_country_code :'fr'
+}
+</script>
+
+<script type="text/javascript">
+    (function(a, b, c, d) {
+    //a='utag.js';
+   //a='utag_rsabec_prod_distro.js';
+    // a='//tags.tiqcdn.com/utag/services-robert/main/prod/utag.js';
+      //    a='//tags.tiqcdn.com/utag/services-robert/main/prod/utag.js'+"?_cb="+Math.random();
+      a='//tags.tiqcdn.com/utag/services-robert-sabec/pmanager/prod/utag.js';
+  //   a='//tags.tiqcdn.com/utag/services-robert-sabec/main/qa/utag.js';
+ //  a='//tags.tiqcdn.com/utag/services-robert-sabec/pm-child/qa/utag.js'+"?_cb="+Math.random();
+  
+    //  a='https://tags.tiqcdn.com/utag/mason/credituniversalcart/prod/utag.js';
+   //  a='//tags.tiqcdn.com/utag/wunderman-thompson-health/sandbox/prod/utag.js';
+   //   a='//tags.tiqcdn.com/utag/services-robert-sabec/consentmanager-1/qa/utag.js'+"?_cb="+Math.random();
+       // a='//tags.tiqcdn.com/utag/services-robert-sabec/main/prod/utag.js';
+       // a = '//tags.tiqcdn.com/utag/services-robert-sabec/main/prod/utag.js' + "?_cb=" + Math.random();
+      // a = '//tags.tiqcdn.com/utag/services-robert-sabec/main/qa/utag.js' + "?_cb=" + Math.random();
+        // a='//tags.tiqcdn.com/utag/services-robert-sabec/main/qa/utag.js'+"?_cb="+Math.random();
+        b = document;
+        c = 'script';
+        d = b.createElement(c);
+        d.src = a;
+        d.type = 'text/java' + c;
+        d.async = true;
+        a = b.getElementsByTagName(c)[0];
+        a.parentNode.insertBefore(d, a);
+    })();
+</script>
+
+<div><h1>pmanager</h1></div>
+<div id = 'optoutmulti' >pmbutton</div>
+<div>
+
+</div>
+</body>
+</html>
