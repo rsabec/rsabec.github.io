@@ -4,6 +4,7 @@ title: "Traditional Apple Pie"
 date: 2026-11-26 10:00:00 -0600
 categories: [recipes, pie]
 tags: [apple, Cosmic Crisp, Granny Smith, baking]
+recipe_group: "Desserts"
 ---
 
 A traditional double-crust apple pie combining the sweetness of Cosmic Crisp apples with the tartness of Granny Smith apples, baked in a flaky butter and lard pastry.

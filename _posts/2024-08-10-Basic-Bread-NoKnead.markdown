@@ -3,6 +3,7 @@ layout: post
 title:  "Ingredients for Basic Yeasted No Knead Bread"
 date:   2024-08-10 1:00:00 -0800
 categories: Recipes Artisan Bread  
+recipe_group: "Bread & Breakfast Baking"
 ---
 
 #  <a href="https://breadtopia.com/no-knead-bread/">No Knead Bread</a> - <a href="https://breadtopia.com/store/oblong-cloche/">Clay Baker</a> in typical oven 

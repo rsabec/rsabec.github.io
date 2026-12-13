@@ -3,6 +3,7 @@ layout: post
 title:  "Keto Gochujang Wings"
 date:   2026-08-16 09:00:00 -0800
 categories: Recipes Chicken Atkins 
+recipe_group: "Main Dishes"
 ---
 
 # Keto Gochujang Wings

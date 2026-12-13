@@ -4,6 +4,7 @@ title: "Marry Me Chicken with Roasted Wax Beans"
 date: 2026-11-18
 categories: [recipes, dinner]
 tags: [chicken, low-carb, wax-beans]
+recipe_group: "Main Dishes"
 ---
 
 A creamy skillet chicken dinner served over oven-roasted wax beans instead of pasta.

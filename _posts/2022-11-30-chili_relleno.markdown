@@ -3,6 +3,7 @@ layout: post
 title:  "Chile Rellenos"
 date:   2022-11-29 20:51:00 -0800
 categories: recipes mexican
+recipe_group: "Main Dishes"
 ---
 
 chile relleno recipe

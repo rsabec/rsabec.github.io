@@ -1,0 +1,7 @@
+{%- assign recipes = "" | split: "" -%}
+{%- for post in site.posts -%}
+  {%- assign categories = post.categories | join: "|" | downcase | split: "|" -%}
+  {%- if post.recipe_group or categories contains "recipes" -%}
+    {%- assign recipes = recipes | push: post -%}
+  {%- endif -%}
+{%- endfor -%}

@@ -3,6 +3,7 @@ layout: post
 title:  "Low-Carb Korean Beef & Broccoli Bowl"
 date:   2026-08-22 11:45:00 -0400
 categories: Recipes Beef Atkins Korean
+recipe_group: "Main Dishes"
 ---
 
 <h1>Low-Carb Korean Beef &amp; Broccoli Bowl</h1>

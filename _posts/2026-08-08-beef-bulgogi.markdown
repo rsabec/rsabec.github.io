@@ -3,6 +3,7 @@ layout: post
 title:  "Atkins Beef Bulgogi"
 date:   2026-08-02 09:00:00 -0800
 categories: Recipes Beef Atkins 
+recipe_group: "Main Dishes"
 ---
 
 # Atkins Beef Bulgogi

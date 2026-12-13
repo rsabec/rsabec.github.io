@@ -3,6 +3,7 @@ layout: post
 title:  "Short Ribs"
 date:   2020-11-08 08:56:00 -0800
 categories: Recipes Beef Stew
+recipe_group: "Main Dishes"
 ---
 
 # Short Ribs .

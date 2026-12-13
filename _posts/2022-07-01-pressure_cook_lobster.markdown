@@ -3,6 +3,7 @@ layout: post
 title:  "Whole Lobster"
 date:   2022-07-01 10:56:00 -0800
 categories: Recipes Seafood 
+recipe_group: "Main Dishes"
 ---
 
 Buy two (2) live lobsters around 2 lbs each.

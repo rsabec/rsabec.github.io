@@ -3,6 +3,8 @@ layout: post
 title:  "Create and Update Jekyll Posts"
 date:   2022-11-24 20:51:00 -0800
 categories: personal website hosting jekyll 
+project_topic: "Websites & Jekyll"
+project_summary: "My workflow for writing and previewing Markdown posts in Jekyll."
 ---
 
 Updating or adding to your posts in Jeckyll is done with the 'markdown' files located in the '\_posts' directory in your Jeckll site.

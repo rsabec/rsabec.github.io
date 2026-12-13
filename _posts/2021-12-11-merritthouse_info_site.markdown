@@ -3,6 +3,8 @@ layout: post
 title:  "Merrit House Information Site"
 date:   2021-12-11 08:30:00 -0800
 categories: website 
+project_topic: "Websites & Jekyll"
+project_summary: "Building a site for the historic Merrit House on Orr’s Island, from domain setup to hosting."
 ---
 
 # Creating a blog and information site for the Historic Merrit House on Orr's Island.

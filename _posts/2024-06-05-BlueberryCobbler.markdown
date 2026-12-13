@@ -3,6 +3,7 @@ layout: post
 title:  "Blueberry Cobbler"
 date:   2024-06-05 09:00:00 -0800
 categories: Recipes Baking  
+recipe_group: "Desserts"
 ---
 
 # Blueberry Cobbler

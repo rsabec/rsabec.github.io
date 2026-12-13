@@ -3,6 +3,7 @@ layout: post
 title:  "Sous Vide Turkey Thighs"
 date:   2020-12-24 08:27:00 -0800
 categories: Recipes Baking 
+recipe_group: "Main Dishes"
 ---
 
 # Sous Vide Turkey Thighs 

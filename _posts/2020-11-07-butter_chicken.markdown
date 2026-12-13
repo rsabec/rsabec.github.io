@@ -3,6 +3,7 @@ layout: post
 title:  "Butter Chicken"
 date:   2020-11-07 08:56:00 -0800
 categories: Recipes Chicken Pressure-Cooker
+recipe_group: "Main Dishes"
 ---
 
 # Butter Chicken with Carrots using a Pressure Cooker.

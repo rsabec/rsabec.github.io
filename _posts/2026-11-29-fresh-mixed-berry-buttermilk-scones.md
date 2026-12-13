@@ -4,6 +4,7 @@ title: "Fresh Mixed Berry Buttermilk Scones"
 date: 2026-11-29
 categories: [recipes, baking]
 tags: [scones, breakfast, blueberries, raspberries, blackberries, buttermilk]
+recipe_group: "Bread & Breakfast Baking"
 ---
 
 Buttery, flaky scones filled with fresh blueberries, raspberries and blackberries. Using a food processor to grate frozen butter simplifies preparation, while powdered buttermilk provides a convenient alternative to fresh buttermilk.

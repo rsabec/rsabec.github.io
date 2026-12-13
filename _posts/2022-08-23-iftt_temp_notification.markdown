@@ -3,6 +3,8 @@ layout: post
 title:  "Homekit Send a notification from the IFTTT"
 date:   2022-08-28 10:56:00 -0800
 categories: Homekit automation 
+project_topic: "Home Automation"
+project_summary: "A walkthrough for sending motion alerts from HomeKit through IFTTT."
 ---
 
 Open the [Contoller](https://controllerforhomekit.com/) Application and click on `Add Automation` - 

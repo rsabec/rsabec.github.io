@@ -3,6 +3,7 @@ layout: post
 title:  "Flaky Pie Dough"
 date:   2025-07-28 1:00:00 -0800
 categories: Recipes Pie Dough  
+recipe_group: "Desserts"
 ---
 
 # Makes enough dough for one 9.5" pie dish

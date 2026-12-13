@@ -3,6 +3,7 @@ layout: post
 title:  "Lentil Sausage Soup"
 date:   2023-09-30 09:00:00 -0800
 categories: Recipes Lentil Soup  
+recipe_group: "Soups"
 ---
 
 # Lentil Sausage Soup - pressure cooker 10min ( or slow cook 4 hours )

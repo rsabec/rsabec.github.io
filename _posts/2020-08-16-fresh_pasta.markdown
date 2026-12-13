@@ -3,6 +3,7 @@ layout: post
 title:  "Fresh Pasta"
 date:   2020-08-16 10:56:00 -0800
 categories: Recipes Pasta 
+recipe_group: "Pasta & Basics"
 ---
 
 # Fresh Egg and Extruded Pasta -

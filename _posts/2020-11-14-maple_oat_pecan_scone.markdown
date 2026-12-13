@@ -3,6 +3,7 @@ layout: post
 title:  "Maple Oat Pecan Scones"
 date:   2020-11-14 08:27:00 -0800
 categories: Recipes Baking 
+recipe_group: "Bread & Breakfast Baking"
 ---
 
 # Maple Oat Pecan Scones

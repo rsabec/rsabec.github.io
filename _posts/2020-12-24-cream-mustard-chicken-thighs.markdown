@@ -3,6 +3,7 @@ layout: post
 title:  "Chicken Thighs with Cream Mustard"
 date:   2021-02-07 09:00:00 -0800
 categories: Recipes Chicken  
+recipe_group: "Main Dishes"
 ---
 
 # Chicken Thighs with Cream Mustard 
