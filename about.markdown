@@ -4,27 +4,10 @@ title: About
 permalink: /about/
 ---
 
-<div> Experienced Solutions Engineer with a demonstrated history of working with enterprise clients in the e-commerce sector. </div>
+I’m Robert Sabec, a Senior Customer Support Engineer at Zeta Global. I’ve helped enterprise customers, including e-commerce teams, collect reliable customer data and connect it to their analytics, advertising, and marketing tools.
 
-<ul>
-  <li>
+My Tealium experience includes supporting iQ Tag Management and the full server-side suite, including EventStream, AudienceStream, and DataAccess. I’ve used JavaScript, data layers, and vendor tags to implement and debug tracking for events like purchases and video plays. On the server side, I’ve helped customers validate data from APIs and SDKs, trace events through vendor connectors, and troubleshoot audience and data delivery. I’ve also used Tealium Functions to extend server-side integrations with JavaScript.
 
-  	Engage with customers to provide technical recommendations, debugging and direct integration programming support.
-  	
-  Collaborate with enterprise clients, tag-vendors and agencies in various projects including GDPR and CCPA compliance to meet deadlines.
+I work with customer engineering and marketing teams, agencies, and technology partners to recommend and implement integrations. I use Chrome DevTools and Charles Proxy to diagnose tracking issues and help teams verify that their data collection respects consent settings.
 
-</li>
-
- <li>Wide range of experience working with, implementing client-side solutions for marketing, advertising, and analytics tools including: Google gtag Analytics, Google Ads, Floodlight, Adobe Apppmeasurement, Facebook Pixel.</li>
-
-  <li>Write HTML, Javascript and jQuery code for custom requirements</li>
-
-  <li>Set up funnel/goal tracking, event tracking, video tracking</li>
-
-  <li>Leverage debugging tools including Chrome Developer Console, Charles Proxy,</li>
-
-  <li>Provide prompt, exceptional customer-service while maintaining professionalism.</li>
-
-</ul>
-
-<div> I am an advid cyclist and enjoy gardening, baking artisan bread and working on my culinary skills. </div>
+Outside work, I enjoy cycling, gardening, baking artisan bread, and cooking.
